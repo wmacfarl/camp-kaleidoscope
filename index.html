@@ -5,40 +5,23 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Camp Kaleidoscope</title>
     <link rel="stylesheet" href="styles.css" />
-    <link
-      rel="icon"
-      type="image/png"
-      href="/favicon/favicon-96x96.png"
-      sizes="96x96"
-    />
+    <link rel="icon" type="image/png" href="/favicon/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
     <link rel="shortcut icon" href="/favicon/favicon.ico" />
-    <link
-      rel="apple-touch-icon"
-      sizes="180x180"
-      href="/favicon/apple-touch-icon.png"
-    />
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
     <link rel="manifest" href="/favicon/site.webmanifest" />
     <!-- MailerLite Universal -->
     <script>
-      (function (w, d, e, u, f, l, n) {
-        w[f] =
-          w[f] ||
-          function () {
-            (w[f].q = w[f].q || []).push(arguments);
-          };
-        l = d.createElement(e);
-        l.async = 1;
-        l.src = u;
-        n = d.getElementsByTagName(e)[0];
-        n.parentNode.insertBefore(l, n);
-      })(
-        window,
-        document,
-        "script",
-        "https://assets.mailerlite.com/js/universal.js",
-        "ml"
-      );
+      (function (windowObject, documentObject, elementName, sourceUrl, functionName, scriptElement, firstScriptElement) {
+        windowObject[functionName] = windowObject[functionName] || function () {
+          (windowObject[functionName].q = windowObject[functionName].q || []).push(arguments);
+        };
+        scriptElement = documentObject.createElement(elementName);
+        scriptElement.async = 1;
+        scriptElement.src = sourceUrl;
+        firstScriptElement = documentObject.getElementsByTagName(elementName)[0];
+        firstScriptElement.parentNode.insertBefore(scriptElement, firstScriptElement);
+      })(window, document, "script", "https://assets.mailerlite.com/js/universal.js", "ml");
       ml("account", "1526125");
     </script>
   </head>
@@ -47,9 +30,7 @@
       <div class="container">
         <a href="index.html" class="active logo">Camp Kaleidoscope</a>
         <input type="checkbox" id="nav-toggle" class="nav-toggle" />
-        <label for="nav-toggle" class="hamburger" aria-label="Toggle menu"
-          >&#9776;</label
-        >
+        <label for="nav-toggle" class="hamburger" aria-label="Toggle menu">&#9776;</label>
         <nav>
           <ul>
             <li><a class="active" href="index.html">Home</a></li>
@@ -64,51 +45,43 @@
     <div class="banner"></div>
 
     <main>
-      <h1 class="page-tagline">
-        Community • Self-Directed Learning • Creative Play
-      </h1>
+      <h1 class="page-tagline">Community • Self-Directed Learning • Creative Play</h1>
 
-      <div class="two-col">
-        <section>
-          <p>
-            Camp Kaleidoscope is a child-centered summer program in Providence,
-            RI. We blend art, engineering, making, and free play for curious
-            kids ages 6-12.
-          </p>
-        </section>
+      <section class="introduction">
+        <p>
+          Camp Kaleidoscope is a child-centered summer program in Providence,
+          RI. We blend art, engineering, making, and free play for curious kids
+          ages 6-12.
+        </p>
+      </section>
 
-        <section class="callout">
-          <h2>Registration is Open!</h2>
-          <p>
-            <strong>June 22-26</strong> &amp; <strong>June 29-July 3</strong><br />
-            8:30 am-3:30 pm<br />
-            $350 / week
-          </p>
-          <a class="button" href="camp.html#register">Register Now</a>
-          <a class="button" href="https://forms.gle/HdQqDptHiU17goek9">Sliding Scale</a>
-        </section>
-      </div>
+      <section class="upcoming-workshops" aria-labelledby="upcoming-workshops-heading">
+        <h2 id="upcoming-workshops-heading">Upcoming Workshops</h2>
+        <p class="workshop-series-intro">
+          Join Camp Kaleidoscope at AS220 Community Studios for free/by-donation
+          Saturday workshops. All are welcome; these are not drop-off events.
+        </p>
 
-      <h2 class="two-col-heading">Stay in touch</h2>
+        <div class="flyers-grid">
+          <a class="flyer-card" href="images/fall-2026-flashlight-workshop.jpg">
+            <img src="images/fall-2026-flashlight-workshop.jpg" alt="Make a Flashlight workshop flyer: Saturday, October 10, 10 AM to 12 PM, for ages 6 to 12." />
+            <span>Make a Flashlight — October 10</span>
+          </a>
+          <a class="flyer-card" href="images/fall-2026-motorcar-workshop.jpg">
+            <img src="images/fall-2026-motorcar-workshop.jpg" alt="Build a Motorcar workshop flyer: Saturday, November 14, 10 AM to 12 PM, for ages 6 to 12." />
+            <span>Build a Motorcar — November 14</span>
+          </a>
+          <a class="flyer-card" href="images/fall-2026-fairy-wand-workshop.jpg">
+            <img src="images/fall-2026-fairy-wand-workshop.jpg" alt="Make a Fairy Wand workshop flyer: Saturday, December 12, 10 AM to 12 PM, for ages 6 to 12." />
+            <span>Make a Fairy Wand — December 12</span>
+          </a>
+        </div>
+      </section>
 
-      <div class="two-col">
-        
-      <div class="two-col">
-        <section>
-          <h3>Upcoming Workshops</h3>
-
-          <div class="workshops-grid">
-            <article class="workshop-card">
-              <h4>None scheduled at this time</h4>
-            </article>
-
-          </div>
-        </section>
-        <section>
-          <h3>Mailing List</h3>
-          <div class="ml-embedded" data-form="1RDbZk"></div>
-        </section>
-      </div>
+      <section class="mailing-list">
+        <h2>Stay in touch</h2>
+        <div class="ml-embedded" data-form="1RDbZk"></div>
+      </section>
     </main>
 
     <footer>© 2026 Camp Kaleidoscope</footer>
